@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirection WhatsApp</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+
+    .box {
+      background: #fff;
+      padding: 30px;
+      border-radius: 14px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      max-width: 420px;
+      width: 100%;
+    }
+
+    .progress-container {
+      width: 100%;
+      background: #e0e0e0;
+      border-radius: 10px;
+      overflow: hidden;
+      height: 12px;
+      margin: 20px 0;
+    }
+
+    .progress-bar {
+      width: 0%;
+      height: 100%;
+      background: #25D366;
+      transition: width 2s linear;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 22px;
+      background: #25D366;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 18px;
+    }
+  </style>
+
+  <script>
+    window.onload = function () {
+      const bar = document.querySelector(".progress-bar");
+
+      // Lancer la barre
+      setTimeout(() => {
+        bar.style.width = "100%";
+      }, 50);
+
+      // Redirection EXACTEMENT après 2 secondes
+      setTimeout(() => {
+        window.location.href =
+          "https://whatsapp.com/channel/0029VbBgm6KFi8xkExn7fV2v";
+      }, 2000);
+    };
+  </script>
+</head>
+
+<body>
+  <div class="box">
+    <h2>Redirection en cours…</h2>
+
+    <div class="progress-container">
+      <div class="progress-bar"></div>
+    </div>
+
+    <p>Connexion à la chaîne WhatsApp</p>
+
+    <a href="https://whatsapp.com/channel/0029VbBgm6KFi8xkExn7fV2v">
+      Rejoindre maintenant
+    </a>
+  </div>
+</body>
+</html>
